@@ -15,7 +15,7 @@ The application data is contained in three main nodes: **players**, **games** an
 
 ## New player insertion
 
-Players data is added to the **players** root node. The new player is choosen by the player.
+Players data is added to the **players** root node. The new player ID is choosen by the player.
 
 ```json
 {
