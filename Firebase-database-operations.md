@@ -148,7 +148,9 @@ One player can reference many games.
             "name": "Tarot",
             "minPlayers": 4,
             "maxPlayers": 5,
-            "tables": {}
+            "tables": {
+                "-GGid123": true
+            }
         },
         "-AAid741": {
             "name": "Uno",
